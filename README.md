@@ -1,4 +1,4 @@
-# Cappy: an iOS Screenshot Workflow
+# 🧢 Cappy: An iOS Screenshot Workflow
 
 Capture repeatable App Store screenshots from an iOS app running in the Xcode
 Simulator. Define the devices, screens, and interactions in a JSON recipe, then
