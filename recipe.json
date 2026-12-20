@@ -1,0 +1,22 @@
+{
+  "project": "../YourApp.xcodeproj",
+  "scheme": "ScreenshotCapture",
+  "bundleIdentifier": "com.example.yourapp",
+  "language": "en",
+  "locale": "en_US",
+  "devices": [
+    {
+      "name": "iphone-medium",
+      "type": "iPhone 17 Pro",
+      "size": [1206, 2622]
+    }
+  ],
+  "shots": [
+    {
+      "name": "01-home",
+      "steps": [
+        {"action": "wait", "target": "home.title"}
+      ]
+    }
+  ]
+}
